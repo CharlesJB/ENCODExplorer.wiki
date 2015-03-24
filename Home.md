@@ -1,8 +1,7 @@
 # ENCODEdb #
 
-## NOTE ##
+This package allows user to quickly access ENCODE project files metadata and give access to helper functions to query the ENCODE rest api.
 
-To use this current development version, the use of the development version of the R6 package (>= 2.0) is mandatory.
 
 ## License ##
 
