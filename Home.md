@@ -2,6 +2,11 @@
 
 This package allows user to quickly access ENCODE project files metadata and give access to helper functions to query the ENCODE rest api.
 
+## Authors ##
+
+[Charles Joly Beauparlant](http://ca.linkedin.com/pub/charles-joly-beauparlant/89/491/3b3 "Charles Joly Beauparlant"), [Audrey Lemaçon](https://www.linkedin.com/in/audreylemacon "Audrey Lemaçon") and [Arnaud Droit](http://ca.linkedin.com/in/drarnaud "Arnaud Droit").
+
+See [Arnaud Droit Lab](http://bioinformatique.ulaval.ca/home/ "Arnaud Droit Lab") website.
 
 ## License ##
 
